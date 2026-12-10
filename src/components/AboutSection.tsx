@@ -19,7 +19,7 @@ export function AboutSection() {
           <div>
             <div className="space-y-6">
               <p className="text-lg leading-relaxed text-muted-foreground">
-                Hi! I am an economist at the Economics Department and the Center for Organizational Research and Evidence at the University of Munich (LMU).
+                Hi! I am an economist at the Economics Department of the University of Munich (LMU).
               </p>
               <p className="text-lg leading-relaxed text-muted-foreground">
                 I design and run experiments on how fragile states can build capacity. My current fieldwork is based in Burundi.
